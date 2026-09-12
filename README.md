@@ -53,7 +53,8 @@ lending-club-analytics/
 │   │   └── architecture.png       # Diagrama renderizado
 │   ├── presentation/
 │   │   ├── slides/                # Pitch executivo (PT-BR / EN-US, .pdf + .pptx)
-│   │   └── speech_script/         # Roteiro de teleprompter (PT-BR / EN-US, .docx + .pdf)
+│   │   ├── speech_script/         # Roteiro de teleprompter (PT-BR / EN-US, .docx + .pdf)
+│   │   └── presentation_videos.md # Guia e links das apresentações em vídeo
 │   ├── data_dictionary.md         # Dicionário de dados (fato_loans + view)
 │   ├── external_benchmarks.md     # Benchmarks externos (SEC, FRED)
 │   └── financial_methodology.md   # Metodologia de CPI e segmentação
@@ -103,8 +104,10 @@ Fontes, links diretos e contexto de uso em [`docs/external_benchmarks.md`](docs/
 | :--- | :--- | :--- |
 | Slides do pitch | [.pptx](docs/presentation/slides/Diagnostico_Credito_Happen_Bank_PT-BR.pptx) · [.pdf](docs/presentation/slides/Diagnostico_Credito_Happen_Bank_PT-BR.pdf) | [.pptx](docs/presentation/slides/Happen_Bank_Credit_Diagnostic_EN-US.pptx) · [.pdf](docs/presentation/slides/Happen_Bank_Credit_Diagnostic_EN-US.pdf) |
 | Roteiro de fala | [.docx](docs/presentation/speech_script/Roteiro_Fala_Happen_Bank_PT-BR.docx) · [.pdf](docs/presentation/speech_script/Roteiro_Fala_Happen_Bank_PT-BR.pdf) | [.docx](docs/presentation/speech_script/Happen_Bank_Speech_Script_EN-US.docx) · [.pdf](docs/presentation/speech_script/Happen_Bank_Speech_Script_EN-US.pdf) |
+| Vídeo do pitch | [YouTube](https://www.youtube.com/watch?v=U1-fgg8Igsg) · [Resumo e Timestamps](docs/presentation/presentation_videos.md) | *(Em breve)* |
 
-- 🔜 **Em breve:** vídeo do pitch executivo (~12 min) com o resultado completo da análise.
+- 🎬 **Disponível:** [Vídeo de Apresentação Executiva em PT-BR (12 min)](https://www.youtube.com/watch?v=U1-fgg8Igsg) — veja o resumo detalhado e a marcação de tempo em [`docs/presentation/presentation_videos.md`](docs/presentation/presentation_videos.md).
+- 🔜 **Em breve:** vídeo do pitch executivo em inglês (EN-US).
 - 🔜 **Em breve:** vídeo do processo técnico — cada decisão tomada, como a IA foi usada ao longo do projeto, e quais perguntas foram feitas no caminho.
 
 ## 🛠️ Stack Técnica
@@ -155,7 +158,8 @@ lending-club-analytics/
 │   │   └── architecture.png       # Rendered diagram
 │   ├── presentation/
 │   │   ├── slides/                # Executive pitch (PT-BR / EN-US, .pdf + .pptx)
-│   │   └── speech_script/         # Teleprompter script (PT-BR / EN-US, .docx + .pdf)
+│   │   ├── speech_script/         # Teleprompter script (PT-BR / EN-US, .docx + .pdf)
+│   │   └── presentation_videos.md # Guide and links for video presentations
 │   ├── data_dictionary.md         # Data dictionary (fato_loans + view)
 │   ├── external_benchmarks.md     # External benchmarks (SEC, FRED)
 │   └── financial_methodology.md   # CPI and segmentation methodology
@@ -205,9 +209,11 @@ Sources, direct links, and usage context in [`docs/external_benchmarks.md`](docs
 | :--- | :--- | :--- |
 | Pitch slides | [.pptx](docs/presentation/slides/Diagnostico_Credito_Happen_Bank_PT-BR.pptx) · [.pdf](docs/presentation/slides/Diagnostico_Credito_Happen_Bank_PT-BR.pdf) | [.pptx](docs/presentation/slides/Happen_Bank_Credit_Diagnostic_EN-US.pptx) · [.pdf](docs/presentation/slides/Happen_Bank_Credit_Diagnostic_EN-US.pdf) |
 | Speech script | [.docx](docs/presentation/speech_script/Roteiro_Fala_Happen_Bank_PT-BR.docx) · [.pdf](docs/presentation/speech_script/Roteiro_Fala_Happen_Bank_PT-BR.pdf) | [.docx](docs/presentation/speech_script/Happen_Bank_Speech_Script_EN-US.docx) · [.pdf](docs/presentation/speech_script/Happen_Bank_Speech_Script_EN-US.pdf) |
+| Pitch video | [YouTube](https://www.youtube.com/watch?v=U1-fgg8Igsg) · [Summary & Timestamps](docs/presentation/presentation_videos.md) | *(Coming soon)* |
 
-- 🔜 **Coming soon:** ~12-minute executive pitch video walking through the full analysis.
-- 🔜 **Coming soon:** technical process video — every decision made, how AI was used throughout the project, and what questions were asked along the way.
+- 🎬 **Available:** [Executive Pitch Video in PT-BR (12 min)](https://www.youtube.com/watch?v=U1-fgg8Igsg) — see detailed summary and timestamps in [`docs/presentation/presentation_videos.md`](docs/presentation/presentation_videos.md).
+- 🔜 **Coming soon:** Executive pitch video in English (EN-US).
+- 🔜 **Coming soon:** Technical process video — every decision made, how AI was used throughout the project, and what questions were asked along the way.
 
 ## 🛠️ Tech Stack
 
