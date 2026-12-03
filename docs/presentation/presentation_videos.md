@@ -59,10 +59,32 @@ Este documento centraliza as apresentações em vídeo referentes à análise di
 - `00:10:35` - Recomendações Estratégicas e Visão Conservadora de Impacto
 - `00:11:56` - Elevação do ROA Final (4,43% para 4,57% a.a.) e Encerramento
 
-## Próximos Lançamentos
+### Lending Club Presentation (EN-US)
 
-- **Pitch Executivo (EN-US):** Apresentação executiva completa em inglês cobrindo o diagnóstico financeiro e recomendações estratégicas. *(Em breve)*
-- **Walkthrough Técnico:** Apresentação detalhada da arquitetura e pipeline de engenharia de dados (Azure Blob Storage, Python, PostgreSQL e Power BI). *(Em breve)*
+- **Título:** Lending Club Presentation (EN-US)
+- **Apresentador:** Thiago da Silva
+- **Duração:** 5 min 23 seg
+- **Plataforma:** YouTube (legendas em inglês)
+- **Link Direto:** [Assistir no YouTube](https://www.youtube.com/watch?v=u18NKglshbk)
+
+#### Resumo da Apresentação
+
+Versão executiva condensada do pitch, em inglês: mesmo diagnóstico, mesmas teses e mesmas recomendações da versão PT-BR (ver resumo acima), em menos da metade do tempo.
+
+#### Marcadores de Tempo (Timestamps)
+
+- `00:00:00` - Visão Geral da Carteira e Correção Monetária (CPI)
+- `00:00:40` - Modelo de Negócio e Dinâmica do Investidor
+- `00:01:05` - Métrica de ROA e Meta de 4,00% a.a.
+- `00:01:33` - Segmentação: Classe de Renda e Comprometimento Orçamentário
+- `00:02:01` - Tese 1: Custo de Oportunidade no "Miolo"
+- `00:02:25` - Detalhamento por Nota de Crédito
+- `00:02:49` - Matriz Integrada
+- `00:03:06` - Tese 2: Prazo do Contrato vs. Classe de Renda
+- `00:03:35` - Impacto Financeiro por Classe de Renda
+- `00:03:51` - O Paradoxo da Nota G
+- `00:04:05` - Recomendações Estratégicas
+- `00:04:47` - Conclusão e Elevação do ROA
 
 ---
 
@@ -120,7 +142,29 @@ This document centralizes the video presentations for the Lending Club (Happen B
 - `00:10:35` - Strategic Recommendations & Conservative Impact View
 - `00:11:56` - Final Portfolio ROA Uplift (4.43% to 4.57% p.a.) & Conclusion
 
-## Upcoming Releases
+### Lending Club Presentation (EN-US)
 
-- **Executive Pitch (EN-US):** Full English video presentation detailing portfolio diagnostics and strategic recommendations. *(Coming soon)*
-- **Technical Walkthrough:** Deep-dive into data engineering architecture and pipeline (Azure Blob Storage, Python, PostgreSQL, and Power BI). *(Coming soon)*
+- **Title:** Lending Club Presentation (EN-US)
+- **Presenter:** Thiago da Silva
+- **Duration:** 5 min 23 sec
+- **Platform:** YouTube (English subtitles)
+- **Direct Link:** [Watch on YouTube](https://www.youtube.com/watch?v=u18NKglshbk)
+
+#### Executive Summary
+
+Condensed English version of the executive pitch: same diagnostics, hypotheses and recommendations as the PT-BR presentation (see summary above), in less than half the time.
+
+#### Timestamps
+
+- `00:00:00` - Portfolio Overview and Inflation Adjustment (CPI)
+- `00:00:40` - Business Model and Investor Dynamics
+- `00:01:05` - ROA Metric and the 4.00% Hurdle
+- `00:01:33` - Segmentation: Income Class and Payment Burden
+- `00:02:01` - Thesis 1: Opportunity Cost in "The Middle"
+- `00:02:25` - Breakdown by Credit Grade
+- `00:02:49` - Integrated Matrix
+- `00:03:06` - Thesis 2: Loan Term vs. Income Class
+- `00:03:35` - Financial Impact by Income Class
+- `00:03:51` - The Grade G Paradox
+- `00:04:05` - Strategic Recommendations
+- `00:04:47` - Conclusion and ROA Uplift
