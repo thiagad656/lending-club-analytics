@@ -208,11 +208,10 @@ Sources, direct links, and usage context in [`docs/external_benchmarks.md`](docs
 | :--- | :--- | :--- |
 | Pitch slides | [.pptx](docs/presentation/slides/Diagnostico_Credito_Happen_Bank_PT-BR.pptx) · [.pdf](docs/presentation/slides/Diagnostico_Credito_Happen_Bank_PT-BR.pdf) | [.pptx](docs/presentation/slides/Happen_Bank_Credit_Diagnostic_EN-US.pptx) · [.pdf](docs/presentation/slides/Happen_Bank_Credit_Diagnostic_EN-US.pdf) |
 | Speech script | [.docx](docs/presentation/speech_script/Roteiro_Fala_Happen_Bank_PT-BR.docx) · [.pdf](docs/presentation/speech_script/Roteiro_Fala_Happen_Bank_PT-BR.pdf) | [.docx](docs/presentation/speech_script/Happen_Bank_Speech_Script_EN-US.docx) · [.pdf](docs/presentation/speech_script/Happen_Bank_Speech_Script_EN-US.pdf) |
-| Pitch video | [YouTube](https://www.youtube.com/watch?v=U1-fgg8Igsg) · [Summary & Timestamps](docs/presentation/presentation_videos.md) | *(Coming soon)* |
+| Pitch video | [YouTube](https://www.youtube.com/watch?v=U1-fgg8Igsg) · [Summary & Timestamps](docs/presentation/presentation_videos.md) | [YouTube](https://www.youtube.com/watch?v=u18NKglshbk) · [Summary & Timestamps](docs/presentation/presentation_videos.md#english) |
 
 - 🎬 **Available:** [Executive Pitch Video in PT-BR (12 min)](https://www.youtube.com/watch?v=U1-fgg8Igsg) — see detailed summary and timestamps in [`docs/presentation/presentation_videos.md`](docs/presentation/presentation_videos.md).
-- 🔜 **Coming soon:** Executive pitch video in English (EN-US).
-- 🔜 **Coming soon:** Technical process video — every decision made, how AI was used throughout the project, and what questions were asked along the way.
+- 🎬 **Available:** [Executive Pitch Video in EN-US (5 min)](https://www.youtube.com/watch?v=u18NKglshbk) — with English subtitles; see summary and timestamps in [`docs/presentation/presentation_videos.md`](docs/presentation/presentation_videos.md#english).
 
 ## 🛠️ Tech Stack
 
